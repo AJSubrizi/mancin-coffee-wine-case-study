@@ -29,11 +29,9 @@ The platform solves four concrete business problems:
 
 ## Screenshots
 
-Screenshots are intentionally not committed here until final production assets are approved by the business.
-
 | Homepage | Catalog | Admin Panel |
 |---|---|---|
-| `screenshots/homepage.png` | `screenshots/catalog.png` | `screenshots/admin-panel.png` |
+| ![Mancin Coffee & Wine homepage](screenshots/homepage.png) | ![Mancin product catalog and cart experience](screenshots/catalog.png) | ![Mancin admin panel for product and order management](screenshots/admin-panel.png) |
 
 ## Architecture
 
